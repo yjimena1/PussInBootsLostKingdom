@@ -1,0 +1,24 @@
+// Proyecto multi-modulo LibGDX: core (logica comun), android (lanzador Android), desktop (pruebas en PC)
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.1.4'
+    }
+}
+
+allprojects {
+    version = '1.0'
+    ext {
+        appName = 'puss-in-boots-lost-kingdom'
+        gdxVersion = '1.12.1'
+    }
+    repositories {
+        mavenCentral()
+        google()
+        maven { url 'https://jitpack.io' }
+    }
+}
